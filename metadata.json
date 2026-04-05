@@ -1,0 +1,5 @@
+{
+  "name": "Responsive Card Grid",
+  "description": "A responsive grid of cards built with React, TypeScript, and Tailwind CSS.",
+  "requestFramePermissions": []
+}
